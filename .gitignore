@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+runs/
+*.log
+metrics_*.json
+yolo11*.pt
+
+HANDOFF.md
